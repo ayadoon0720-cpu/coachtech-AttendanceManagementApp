@@ -1,0 +1,85 @@
+body {
+    background: #f5f5f5;
+}
+
+.staff-attendance-container {
+    width: 900px;
+    margin: 50px auto;
+}
+
+.page-title {
+    font-size: 28px;
+    font-weight: bold;
+    border-left: 6px solid #000;
+    padding-left: 15px;
+    margin-bottom: 40px;
+}
+
+.month-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.month-link {
+    color: #737373;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.month-display {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.calendar-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.attendance-table th {
+    background: #fff;
+    color: #737373;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.attendance-table td {
+    text-align: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.detail-link {
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.csv-button-area {
+    text-align: right;
+    margin-top: 30px;
+}
+
+.csv-button {
+    display: inline-block;
+    background: #000;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+}

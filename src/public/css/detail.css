@@ -1,0 +1,122 @@
+.container {
+    width: 100%;
+    max-width: 900px;
+    margin: 60px auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+    border-left: 4px solid black;
+    padding-left: 10px;
+}
+
+.detail-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 0;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.row {
+    display: flex;
+    border-bottom: 1px solid #E1E1E1;
+    padding: 20px 30px;
+}
+
+.label {
+    width: 150px;
+    margin-left: 20px;
+    margin-right: 80px;
+    color: #737373;
+}
+
+.value {
+    flex: 1;
+    margin-left: 50px;
+    display: flex;
+}
+
+.value.flex.name {
+    margin-left: 75px;
+}
+
+.value.flex.date-value {
+    gap: 165px;
+   margin-left: 75px;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.wave {
+    width: 30px;
+    text-align: center;
+    margin: 0 30px;
+}
+
+.btn {
+    width: 80px;
+    margin-top: 20px;
+    border-radius: 6px;
+    float: right;
+    background: black;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+.error {
+    color: red;
+    text-align: right;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+/* 通常の編集画面 */
+.edit-time {
+    width: 110px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+}
+
+/* 承認待ち画面 */
+.readonly-time {
+    width: 110px;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+    text-align: center;
+    margin-left: -6px;
+}
+
+/* 通常textarea */
+.edit-textarea {
+    width: 330px;
+    height: 55px;
+    margin-top: 0;
+    margin-bottom: 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* 承認待ちtextarea */
+.readonly-textarea {
+    width: 400px;
+    height: 60px;
+    margin-left: 28px;
+    border: none;
+    background: transparent;
+    outline: none;
+    resize: none;
+    font-size: 16px;
+}

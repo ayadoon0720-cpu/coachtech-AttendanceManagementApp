@@ -1,0 +1,94 @@
+/* リセット */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #222;
+}
+
+/* ヘッダー */
+.header {
+    background: #000;
+    color: #fff;
+    height: 63px;
+    display: flex;
+    align-items: center;
+}
+
+.header-inner {
+    width: 100%;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+/* ロゴ */
+.logo img {
+    height: 28px;
+    display: block;
+    vertical-align: middle;
+}
+
+/* ナビ */
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    height: 100%;
+
+    margin-left: auto;
+}
+
+/* リンク */
+.nav a {
+    display: flex;
+    align-items: center;
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    height: 100%;
+
+    color: #fff;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.nav a:hover {
+    opacity: 0.7;
+}
+
+button {
+    all: unset;
+}
+/* ログアウト */
+.logout-form {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    height: 100%;
+
+    line-height: 1;
+}
+
+.nav>* {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.nav-link:hover {
+    opacity: 0.7;
+}
+
+/* メイン */
+.main {
+    background: #eee;
+    min-height: 100vh;
+    padding-top: 20px;
+}

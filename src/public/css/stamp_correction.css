@@ -1,0 +1,91 @@
+body {
+    background: #f0f0f0;
+}
+
+/* 全体 */
+.container {
+    width: 800px;
+    margin: 40px auto;
+}
+
+/* タイトル */
+h2 {
+    font-size: 24px;
+    border-left: 4px solid #000;
+    padding-left: 12px;
+    margin-bottom: 30px;
+}
+
+/* タブ全体 */
+.tabs {
+    display: flex;
+    gap: 40px;
+    border-bottom: 1px solid #999;
+    margin-bottom: 30px;
+}
+
+/* タブ */
+.tab {
+    background: none;
+    border: none;
+    font-size: 16px;
+    padding-bottom: 10px;
+    cursor: pointer;
+    color: #999;
+}
+
+/* 選択中 */
+.tab.active {
+    color: #000;
+    border-bottom: 2px solid #000;
+    margin-bottom: -1px;
+}
+
+/* 非表示 */
+.tab-content {
+    display: none;
+}
+
+/* 表示 */
+.tab-content.active {
+    display: block;
+}
+
+/* テーブル */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* ヘッダー */
+th {
+    background: #fff;
+    color: #777;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 16px;
+    text-align: left;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+/* データ */
+td {
+    padding: 16px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 14px;
+}
+
+/* 最後の線消す */
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* 詳細 */
+td a {
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+}

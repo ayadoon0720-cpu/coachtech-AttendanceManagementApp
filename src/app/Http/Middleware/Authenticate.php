@@ -15,6 +15,13 @@ class Authenticate extends Middleware
     protected function redirectTo($request)
     {
         if (! $request->expectsJson()) {
+
+            // 管理者ページならadminログインへ
+            if ($request->is('admin/*')) {
+                return route('admin.login');
+            }
+
+            // それ以外は通常ログイン
             return route('login');
         }
     }

@@ -1,0 +1,37 @@
+.container {
+    width: 700px;
+    margin: 80px auto;
+    text-align: center
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    border-left: 4px solid #000;
+    text-align: start;
+    padding-left: 10px;
+}
+
+.staff-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 6px;
+}
+
+.staff-table th,
+.staff-table td {
+    padding: 12px;
+    border-bottom: 2px solid #ddd;
+}
+
+.staff-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.staff-table a {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
