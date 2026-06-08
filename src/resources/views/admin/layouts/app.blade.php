@@ -15,7 +15,7 @@
     <div class="header-inner">
 
         <div class="logo">
-    <img src="{{ asset('img/logo.png') }}" alt="ロゴ">
+         <img src="{{ asset('img/logo.png') }}" alt="ロゴ">
         </div>
 
         <nav class="nav">

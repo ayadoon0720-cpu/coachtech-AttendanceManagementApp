@@ -7,7 +7,7 @@
 @section('content')
 <div class="container">
 
-    <h2>勤怠一覧</h2>
+    <h1>勤怠一覧</h1>
 
     <!-- 月切り替え -->
     <div class="month-nav">

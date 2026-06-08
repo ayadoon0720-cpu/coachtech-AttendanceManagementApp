@@ -6,9 +6,9 @@
 
 @section('content')
 <div class="container">
-    <h2 class="title">
+    <h1 class="title">
         {{ $date->format('Y年n月j日') }}の勤怠
-    </h2>
+    </h1>
 
     {{-- 日付ナビ --}}
     <div class="date-nav">
@@ -41,54 +41,42 @@
         <tbody>
             @foreach ($users as $user)
                 @php
-                    $attendance = $attendances[$user->id] ?? null;
+                $attendance = $attendances[$user->id] ?? null;
 
-                    // 時間表示を H:i に変換
-                    $clockIn = $attendance && $attendance->clock_in
-                        ? \Carbon\Carbon::parse($attendance->clock_in)->format('H:i')
+                // 時間表示を H:i に変換
+                $clockIn = $attendance && $attendance->clock_in ? \Carbon\Carbon::parse($attendance->clock_in)->format('H:i')
                         : '';
 
-                    $clockOut = $attendance && $attendance->clock_out
-                        ? \Carbon\Carbon::parse($attendance->clock_out)->format('H:i')
+                $clockOut = $attendance && $attendance->clock_out ? \Carbon\Carbon::parse($attendance->clock_out)->format('H:i')
                         : '';
 
-                    // 休憩合計（分）
-                    $breakMinutes = 0;
+                // 休憩合計（分）
+                $breakMinutes = 0;
 
-                    if ($attendance) {
-                        foreach ($attendance->breaks as $break) {
-                            if ($break->break_start && $break->break_end) {
-                                $breakMinutes +=
-                                    \Carbon\Carbon::parse($break->break_start)
-                                        ->diffInMinutes(
-                                            \Carbon\Carbon::parse($break->break_end)
+                if ($attendance) {
+                foreach ($attendance->breaks as $break) {
+                    if ($break->break_start && $break->break_end) {
+                        $breakMinutes += \Carbon\Carbon::parse($break->break_start)->diffInMinutes( \Carbon\Carbon::parse($break->break_end)
                                         );
-                            }
                         }
                     }
+                }
 
-                    // 休憩表示
-                    $breakTime = $breakMinutes
-                        ? sprintf('%02d:%02d', floor($breakMinutes / 60), $breakMinutes % 60)
+                // 休憩表示
+                $breakTime = $breakMinutes ? sprintf('%02d:%02d', floor($breakMinutes / 60), $breakMinutes % 60)
                         : '';
 
-                    // 勤務合計
-                    $total = '';
+                // 勤務合計
+                $total = '';
 
-                    if ($attendance && $attendance->clock_in && $attendance->clock_out) {
+                if ($attendance && $attendance->clock_in && $attendance->clock_out) {
 
-                        $workMinutes =
-                            \Carbon\Carbon::parse($attendance->clock_in)
-                                ->diffInMinutes(
-                                    \Carbon\Carbon::parse($attendance->clock_out)
+                $workMinutes = \Carbon\Carbon::parse($attendance->clock_in)->diffInMinutes( \Carbon\Carbon::parse($attendance->clock_out)
                                 ) - $breakMinutes;
 
-                        $total = sprintf(
-                            '%02d:%02d',
-                            floor($workMinutes / 60),
-                            $workMinutes % 60
-                        );
-                    }
+                $total = sprintf( '%02d:%02d', floor($workMinutes / 60), $workMinutes % 60
+                );
+                }
                 @endphp
 
                 <tr>

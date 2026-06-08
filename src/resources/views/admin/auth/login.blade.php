@@ -20,7 +20,7 @@
     </header>
 
     <div class="auth-container">
-      <h2>管理者ログイン</h2>
+      <h1>管理者ログイン</h1>
 
       <form method="POST" action="/admin/login">
         @csrf

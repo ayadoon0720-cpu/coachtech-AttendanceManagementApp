@@ -8,40 +8,23 @@
 
 <div class="staff-attendance-container">
 
-    <h2 class="page-title">
+    <h1 class="page-title">
         {{ $user->name }}さんの勤怠
-    </h2>
+    </h1>
 
     <div class="month-navigation">
 
-        <a
-            href="{{ route('admin.attendance.staff', [
-                'id' => $user->id,
-                'month' => $currentMonth->copy()->subMonth()->format('Y-m')
-            ]) }}"
-            class="month-link"
-        >
-            ← 前月
+        <a href="{{ route('admin.attendance.staff', [ 'id' => $user->id, 'month' => $currentMonth->copy()->subMonth()->format('Y-m') ]) }}" class="month-link">← 前月
         </a>
 
         <div class="month-display">
 
-            <img
-                src="{{ asset('img/calendar.png') }}"
-                class="calendar-icon"
-            >
+            <img src="{{ asset('img/calendar.png') }}" class="calendar-icon">
 
             {{ $currentMonth->format('Y/m') }}
         </div>
 
-        <a
-            href="{{ route('admin.attendance.staff', [
-                'id' => $user->id,
-                'month' => $currentMonth->copy()->addMonth()->format('Y-m')
-            ]) }}"
-            class="month-link"
-        >
-            翌月 →
+        <a href="{{ route('admin.attendance.staff', [ 'id' => $user->id, 'month' => $currentMonth->copy()->addMonth()->format('Y-m') ]) }}" class="month-link">翌月 →
         </a>
 
     </div>
@@ -126,11 +109,7 @@
 
                     @if($attendance)
 
-                        <a
-                            href="{{ route('admin.attendance.show', $attendance->id) }}"
-                            class="detail-link"
-                        >
-                            詳細
+                        <a href="{{ route('admin.attendance.show', $attendance->id) }}" class="detail-link">詳細
                         </a>
 
                     @endif
@@ -145,14 +124,7 @@
 
     <div class="csv-button-area">
 
-        <a
-            href="{{ route('admin.attendance.staff.csv', [
-                'id' => $user->id,
-                'month' => $currentMonth->format('Y-m')
-            ]) }}"
-            class="csv-button"
-        >
-            CSV出力
+        <a href="{{ route('admin.attendance.staff.csv', [ 'id' => $user->id, 'month' => $currentMonth->format('Y-m') ]) }}" class="csv-button">CSV出力
         </a>
 
     </div>

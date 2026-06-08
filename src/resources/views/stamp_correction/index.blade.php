@@ -7,7 +7,7 @@
 @section('content')
 <div class="container">
 
-    <h2>申請一覧</h2>
+    <h1>申請一覧</h1>
 
     <!-- タブ -->
     <div class="tabs">

@@ -55,6 +55,8 @@ php artisan migrate --seed
 ![alt](ER.png)
 ## 開発環境
 - phpMyAdmin：http://localhost:8080/
+- ログイン画面(一般ユーザー)：http://localhost/login
+- ログイン画面(管理者)：http://localhost/admin/login
 ## テスト環境
 1. テスト用データベースの作成(MySQL)
 ```
@@ -145,4 +147,5 @@ php artisan make:test HelloTest
 - 修正申請承認
 ### テスト結果
 テスト数：81件
+
 各機能について、正常系および異常系のテストを実施し、「テストケース一覧」に記載された期待挙動を満たしていることを確認しました。

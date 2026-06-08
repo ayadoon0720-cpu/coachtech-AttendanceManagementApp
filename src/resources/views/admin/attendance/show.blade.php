@@ -8,7 +8,7 @@
 
 <div class="attendance-detail-container">
 
-    <h2 class="page-title">勤怠詳細</h2>
+    <h1 class="page-title">勤怠詳細</h1>
 
     @if(session('success'))
         <div class="success-message">
@@ -46,8 +46,7 @@
 
     <form
         action="{{ route('admin.attendance.update', $attendance->id) }}"
-        method="POST"
-    >
+        method="POST">
         @csrf
 
         <table class="attendance-table">
@@ -77,8 +76,7 @@
                         type="time"
                         name="requested_clock_in"
                         value="{{ old('clock_in', substr($attendance->clock_in,0,5)) }}"
-                        {{ $isPending ? 'disabled' : '' }}
-                    >
+                        {{ $isPending ? 'disabled' : '' }}>
 
                     <span class="wave">〜</span>
 
@@ -86,8 +84,7 @@
                         type="time"
                         name="requested_clock_out"
                         value="{{ old('clock_out', substr($attendance->clock_out,0,5)) }}"
-                        {{ $isPending ? 'disabled' : '' }}
-                    >
+                        {{ $isPending ? 'disabled' : '' }}>
                 </td>
             </tr>
 
@@ -104,8 +101,7 @@
                             type="time"
                             name="breaks[{{ $i }}][break_start]"
                             value="{{ old('breaks.'.$i.'.break_start', isset($attendance->breaks[$i]) ? substr($attendance->breaks[$i]->break_start,0,5) : '') }}"
-                            {{ $isPending ? 'disabled' : '' }}
-                        >
+                            {{ $isPending ? 'disabled' : '' }}>
 
                         <span class="wave">〜</span>
 
@@ -113,8 +109,7 @@
                             type="time"
                             name="breaks[{{ $i }}][break_end]"
                             value="{{ old('breaks.'.$i.'.break_end', isset($attendance->breaks[$i]) ? substr($attendance->breaks[$i]->break_end,0,5) : '') }}"
-                            {{ $isPending ? 'disabled' : '' }}
-                        >
+                            {{ $isPending ? 'disabled' : '' }}>
                     </td>
                 </tr>
 
@@ -126,8 +121,7 @@
                 <td>
                     <textarea
                         name="note"
-                        {{ $isPending ? 'disabled' : '' }}
-                    >{{ old('note', $attendance->note) }}</textarea>
+                        {{ $isPending ? 'disabled' : '' }}>{{ old('note', $attendance->note) }}</textarea>
                 </td>
             </tr>
 

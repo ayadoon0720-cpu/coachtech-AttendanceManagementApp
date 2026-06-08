@@ -4,7 +4,6 @@ namespace Tests\Feature\Attendance;
 
 use Tests\TestCase;
 use App\Models\User;
-use App\Models\Attendance;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 
 class DateDisplayTest extends TestCase

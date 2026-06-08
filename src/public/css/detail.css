@@ -4,7 +4,7 @@
     margin: 60px auto;
 }
 
-h2 {
+h1 {
     margin-bottom: 20px;
     font-size: 20px;
     border-left: 4px solid black;
@@ -119,4 +119,16 @@ h2 {
     outline: none;
     resize: none;
     font-size: 16px;
+}
+
+.error-list {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+.error-item {
+    color: red;
+    font-size: 18px;
+    margin-bottom: 5px;
 }

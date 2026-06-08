@@ -8,7 +8,7 @@
 
 <div class="attendance-detail-container">
 
-    <h2 class="page-title">勤怠詳細</h2>
+    <h1 class="page-title">勤怠詳細</h1>
 
     @if(session('success'))
         <div class="success-message">
@@ -89,8 +89,7 @@
 
             <form
                 action="{{ route('admin.stamp_correction.approve', $requestData->id) }}"
-                method="POST"
-            >
+                method="POST">
                 @csrf
 
                 <button type="submit" class="edit-button">

@@ -7,13 +7,13 @@
 @section('content')
 <div class="container">
 
-    <h2>勤怠詳細</h2>
+    <h1>勤怠詳細</h1>
 
 @if ($errors->any())
     <div>
-        <ul>
+        <ul class="error-list">
             @foreach ($errors->all() as $error)
-                <li>{{ $error }}</li>
+                <li class="error-item">{{ $error }}</li>
             @endforeach
         </ul>
     </div>

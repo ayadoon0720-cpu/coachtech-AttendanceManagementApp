@@ -20,7 +20,7 @@ body {
 /* =========================
    タイトル
 ========================= */
-.container h2 {
+.container h1 {
     font-size: 20px;
     margin-bottom: 20px;
     border-left: 4px solid #000;
